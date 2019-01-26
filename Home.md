@@ -1,6 +1,6 @@
 # qolib
 qolib contains the following libs:
 
-* qolib
+* [qolib](qolib)
 * qonet
 * qlist
